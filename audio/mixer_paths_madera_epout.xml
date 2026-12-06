@@ -993,6 +993,14 @@
 		<path name="dmic-endfire" />
 	</path>
 
+	<path name="handset-stereo-dmic-ef">
+		<path name="dmic-endfire" />
+	</path>
+
+	<path name="speaker-stereo-dmic-ef">
+		<path name="dmic-endfire" />
+	</path>
+
 	<path name="camcorder-mic-bf">
 		<path name="AOV" />
 		<ctl name="SLIM_0_TX Channels" value="Two" />
